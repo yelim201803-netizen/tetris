@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나의 테트리스 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>🎮 TETRIS</h1>
+    <p>나의 테트리스 게임</p>
+    <div class="layout">
+      <canvas id="board" width="300" height="600"></canvas>
+      <aside>
+        <h2>점수</h2>
+        <div id="score">0</div>
+        <h2>다음 블록</h2>
+        <canvas id="next" width="120" height="120"></canvas>
+        <button id="start">게임 시작</button>
+        <button id="restart">다시 시작</button>
+        <p id="status">시작 버튼을 누르세요</p>
+      </aside>
+    </div>
+    <p class="help">← → 이동 | ↑ 회전 | ↓ 내리기 | Space 즉시 내리기</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
